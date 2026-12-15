@@ -1,0 +1,18 @@
+{
+  "name": "pagescms-nuxt-starter",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt generate"
+  },
+  "dependencies": {
+    "nuxt": "4.7.1",
+    "@nuxt/content": "3.17.0",
+    "vue": "3.5.47",
+    "better-sqlite3": "13.2.0"
+  },
+  "engines": {
+    "node": ">=24.22.2"
+  }
+}
