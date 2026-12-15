@@ -25,7 +25,7 @@ Open [localhost:3000](http://localhost:3000/). Pull the latest commit after savi
 - [`content/blog/`](content/blog/) contains the posts and their YAML front matter.
 - [`public/uploads/`](public/uploads/) stores images. Select a cover in the editor.
 
-`content.config.ts` defines the `posts` collection. Use the Markdown source field for MDC components. Each file produces a route under `/blog/`. The static build follows links from the homepage. Nuxt Content builds its local index from the Markdown files.
+`content.config.ts` defines the `posts` collection. Try editing the text inside the `::callout` block in **Swimming before sunrise**. Keep the opening and closing markers so Nuxt renders the callout component. Each file produces a route under `/blog/`. The static build follows links from the homepage. Nuxt Content builds its local index from the Markdown files.
 
 ## Build and deploy
 
